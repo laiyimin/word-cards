@@ -1,0 +1,57 @@
+{
+ "decks": {
+  "dsample": {
+   "c": 1796439600000,
+   "cards": [
+    {
+     "en": "apple",
+     "ex": "I eat an apple every day.",
+     "id": "csample1",
+     "pos": "n.",
+     "zh": "蘋果"
+    },
+    {
+     "en": "banana",
+     "ex": "",
+     "id": "csample2",
+     "pos": "n.",
+     "zh": "香蕉"
+    },
+    {
+     "en": "beautiful",
+     "ex": "What a beautiful day!",
+     "id": "csample3",
+     "pos": "adj.",
+     "zh": "美麗的"
+    },
+    {
+     "en": "look at",
+     "ex": "",
+     "id": "csample4",
+     "pos": "v.",
+     "zh": "看"
+    },
+    {
+     "en": "ice cream",
+     "ex": "",
+     "id": "csample5",
+     "pos": "n.",
+     "zh": "冰淇淋"
+    },
+    {
+     "en": "library",
+     "ex": "I read books in the library.",
+     "id": "csample6",
+     "pos": "n.",
+     "zh": "圖書館"
+    }
+   ],
+   "id": "dsample",
+   "name": "範例（可以刪除）",
+   "u": 1796439600000
+  }
+ },
+ "history": {},
+ "stats": {},
+ "v": 1
+}
