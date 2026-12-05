@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>單字卡</title>
+<meta name="description" content="英文單字卡：聽英文寫拼字、聽中文寫英文，錯的字一輪一輪練到全對。">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="單字卡">
+<meta name="theme-color" content="#3563e9">
+<meta name="format-detection" content="telephone=no">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="icon" type="image/png" href="icons/icon-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="css/style.css?v=1.0.0">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#/home"><span class="brand-icon">Aa</span>單字卡</a>
+  <button id="syncBadge" class="badge" type="button">…</button>
+</header>
+
+<main id="main" aria-live="polite"></main>
+
+<nav class="tabbar" id="tabbar">
+  <a href="#/home" data-tab="home"><span>🎧</span>複習</a>
+  <a href="#/decks" data-tab="decks"><span>📒</span>單字表</a>
+  <a href="#/mistakes" data-tab="mistakes"><span>❗</span>錯題本</a>
+  <a href="#/history" data-tab="history"><span>📈</span>紀錄</a>
+  <a href="#/settings" data-tab="settings"><span>⚙️</span>設定</a>
+</nav>
+
+<div id="modal"></div>
+<div id="toast" role="status"></div>
+
+<script src="js/parser.js?v=1.0.0"></script>
+<script src="js/store.js?v=1.0.0"></script>
+<script src="js/speech.js?v=1.0.0"></script>
+<script src="js/app.js?v=1.0.0"></script>
+</body>
+</html>
