@@ -5,7 +5,7 @@
   var S = window.Store;
   var P = window.WordParser;
   var V = window.Speech;
-  var VERSION = '1.0.0';
+  var VERSION = '1.1.0';
   var main = document.getElementById('main');
 
   // ---------- 小工具 ----------
@@ -141,6 +141,12 @@
       if (ui.sel.indexOf(d.id) >= 0) (d.cards || []).forEach(function (c) { ids.push(c.id); });
     });
     return ids;
+  }
+
+  // 先把要考的字的真人錄音查好，複習時就不用等
+  function prefetchIds(ids) {
+    var idx = S.cardIndex();
+    V.prefetch(ids.filter(function (id) { return idx[id]; }).map(function (id) { return idx[id].card.en; }));
   }
 
   // 題數有限時：錯題本 > 沒考過的字 > 很久沒複習的字
@@ -286,6 +292,7 @@
     }
 
     var ids = selectedCardIds();
+    prefetchIds(ids);
     h += '<section class="card"><h2><span class="step">1</span>要複習哪些字？</h2><div class="deck-grid">';
     h += '<button class="chip-deck mistakes' + (ui.mistakes ? ' on' : '') + '" data-act="pick-mistakes"' +
       (weak.length ? '' : ' disabled') + '><b>❗ 錯題本</b><small>' + weak.length + ' 個字</small></button>';
@@ -336,6 +343,7 @@
       var c = idx[id].card;
       cards[id] = { en: c.en, zh: c.zh, pos: c.pos || '', ex: c.ex || '' };
     });
+    V.prefetch(ids.map(function (id) { return cards[id].en; }));
     Session.set({
       id: S.uid('s'), mode: mode, label: info.label, deckIds: info.deckIds || [], order: info.order || 'shuffle',
       cards: cards, all: ids.slice(), round: 1, queue: ids.slice(), idx: 0, res: {}, revealed: false,
@@ -385,7 +393,7 @@
 
   function sayPrompt(s) {
     var c = curCard(s);
-    if (s.mode === 'en') V.speak(c.en, 'en'); else V.speak(c.zh, 'zh');
+    if (s.mode === 'en') V.sayWord(c.en); else V.speak(c.zh, 'zh');
   }
 
   function jrow(label, k, v) {
@@ -451,7 +459,7 @@
     s.revealed = true;
     Session.save();
     renderCard(s, false);
-    if (s.mode === 'zh') V.speak(curCard(s).en, 'en');
+    if (s.mode === 'zh') V.sayWord(curCard(s).en);
   }
 
   function judge(k, v) {
@@ -737,6 +745,7 @@
 
     if (!isNew) {
       var cards = deck.cards || [];
+      V.prefetch(cards.map(function (c) { return c.en; }));
       h += '<section class="card"><div class="sec-head"><h3>單字（' + cards.length + '）</h3>' +
         '<button class="btn-primary sm" data-act="review-deck" data-id="' + deck.id + '">複習這個單字表</button></div>' +
         '<p class="muted small">直接點文字就能修改，改完會自動儲存。</p><div class="wtable">';
@@ -816,6 +825,7 @@
       deck = Object.assign({}, old, { name: name, cards: (old.cards || []).concat(newCards) });
     }
     S.saveDeck(deck);
+    V.prefetch(newCards.map(function (c) { return c.en; }));
     localStorage.removeItem(draftKey(id));
     if (isNew) localStorage.removeItem('wc.draftname');
     toast((isNew ? '已建立「' + deck.name + '」' : '已加入') + '，共 ' + newCards.length + ' 個新單字');
@@ -956,16 +966,35 @@
   // ======================================================================
   // 設定
   // ======================================================================
+  var QUALITY_LABEL = ['精簡版', '', '加強版', '★高品質'];
+  function voiceLabel(v) {
+    var q = QUALITY_LABEL[V.quality(v)];
+    return v.name + '（' + v.lang + (q ? '・' + q : '') + '）';
+  }
+
+  // 依品質排序：高品質在最上面
   function voiceOptions(lang) {
     var cur = V.prefs[lang] || '';
-    var list = V.voices(lang);
+    var list = V.voices(lang).slice().sort(function (a, b) { return V.quality(b) - V.quality(a); });
     var auto = V.current(lang);
-    var h = '<option value="">自動（' + esc(auto ? auto.name : '系統預設') + '）</option>';
+    var h = '<option value="">自動：' + esc(auto ? voiceLabel(auto) : '系統預設') + '</option>';
     list.forEach(function (v) {
       h += '<option value="' + esc(v.voiceURI) + '"' + (v.voiceURI === cur ? ' selected' : '') + '>' +
-        esc(v.name) + '（' + esc(v.lang) + '）</option>';
+        esc(voiceLabel(v)) + '</option>';
     });
     return h;
+  }
+
+  // 這台裝置的最佳語音如果只是一般版，提醒可以下載加強版
+  function voiceTip() {
+    var en = V.current('en'), zh = V.current('zh');
+    var weak = [];
+    if (en && V.quality(en) < 2) weak.push('英文');
+    if (zh && V.quality(zh) < 2) weak.push('中文');
+    if (!weak.length) return '<p class="muted small">✅ 已經在使用加強版或高品質語音。</p>';
+    return '<div class="notice small">目前' + weak.join('、') + '用的是一般版語音。iPad 可以免費下載更清楚的版本：' +
+      '<b>設定 → 輔助使用 → 朗讀內容 → 聲音</b>，英文選 Ava 或 Samantha、中文（台灣）選美佳，下載「高品質」或「加強版」。' +
+      '下載後重新開啟這個 App，會自動改用比較清楚的那一個。</div>';
   }
 
   function renderSettings() {
@@ -1004,13 +1033,17 @@
 
     h += '<section class="card"><h3>🔊 語音</h3>';
     if (!V.supported) h += '<p class="bad-text">這個瀏覽器不支援語音朗讀。</p>';
-    h += '<div class="field-row"><label class="field grow"><span>英文語音</span><select id="vEn">' + voiceOptions('en') + '</select></label>' +
+    h += '<label class="check"><input type="checkbox" id="humanToggle"' + (V.prefs.human ? ' checked' : '') + '>' +
+      '<span><b>英文單字優先播放真人錄音</b><small>來自英文維基詞典（Wiktionary／Wikimedia Commons，CC 授權）的真人發音，美式優先。例句、句子或詞典裡沒有錄音的字，會自動改用下面的合成語音。</small></span></label>' +
+      '<div class="row-btns wrap"><button class="btn" data-act="test-human">試聽真人錄音（beautiful）</button></div>' +
+      '<div class="field-row"><label class="field grow"><span>英文合成語音</span><select id="vEn">' + voiceOptions('en') + '</select></label>' +
       '<button class="btn" data-act="test-voice" data-lang="en">試聽</button></div>' +
       '<div class="field-row"><label class="field grow"><span>中文語音</span><select id="vZh">' + voiceOptions('zh') + '</select></label>' +
       '<button class="btn" data-act="test-voice" data-lang="zh">試聽</button></div>' +
-      '<label class="field"><span>語速：<b id="rateVal">' + V.prefs.rate + '</b></span>' +
+      voiceTip() +
+      '<label class="field"><span>合成語音語速：<b id="rateVal">' + V.prefs.rate + '</b></span>' +
       '<input id="rate" type="range" min="0.6" max="1.2" step="0.05" value="' + V.prefs.rate + '"></label>' +
-      '<p class="muted small">想要更自然的聲音：iPad 的「設定 → 輔助使用 → 朗讀內容 → 聲音」可以下載「加強版」語音，下載後在這裡選。</p></section>';
+      '</section>';
 
     h += '<section class="card"><h3>📲 加到主畫面</h3>' +
       '<p>在 iPad 的 Safari 按「分享」→「加入主畫面」，之後就像 App 一樣全螢幕開啟。' +
@@ -1080,8 +1113,8 @@
 
     // 複習
     'say-prompt': function () { var s = Session.get(); if (s) sayPrompt(s); },
-    'say-en': function () { var s = Session.get(); if (s) V.speak(curCard(s).en, 'en'); },
-    'say-slow': function () { var s = Session.get(); if (s) V.speak(curCard(s).en, 'en', { slow: true }); },
+    'say-en': function () { var s = Session.get(); if (s) V.sayWord(curCard(s).en); },
+    'say-slow': function () { var s = Session.get(); if (s) V.sayWord(curCard(s).en, { slow: true }); },
     'spell': function () { var s = Session.get(); if (s) V.spell(curCard(s).en); },
     'say-ex': function () { var s = Session.get(); if (s) V.speak(englishPart(curCard(s).ex), 'en'); },
     'reveal': reveal,
@@ -1103,11 +1136,15 @@
     },
 
     // 通用發音
-    'say': function (el) { V.speak(el.getAttribute('data-text'), el.getAttribute('data-lang') || 'en'); },
+    'say': function (el) {
+      var lang = el.getAttribute('data-lang') || 'en';
+      if (lang === 'en') V.sayWord(el.getAttribute('data-text'));
+      else V.speak(el.getAttribute('data-text'), lang);
+    },
     'spell-text': function (el) { V.spell(el.getAttribute('data-text')); },
     'say-row': function (el) {
       var row = el.closest('.wrow');
-      V.speak($('.w-en', row).value, 'en');
+      V.sayWord($('.w-en', row).value);
     },
 
     // 單字表
@@ -1208,6 +1245,10 @@
       var lang = el.getAttribute('data-lang');
       V.speak(lang === 'en' ? 'Hello! Let\'s practice English words.' : '你好，我們來複習英文單字。', lang);
     },
+    'test-human': function () {
+      if (!V.prefs.human) { toast('請先勾選上面的「優先播放真人錄音」'); return; }
+      V.sayWord('beautiful');
+    },
     'clear-local': function () {
       if (!confirm('清除這台裝置的暫存資料？（GitHub 上的資料不受影響）')) return;
       S.clearLocal();
@@ -1255,6 +1296,10 @@
       if (deck && name && name !== deck.name) { S.saveDeck(Object.assign({}, deck, { name: name })); toast('已改名'); }
     } else if (t.id === 'vEn') V.setPref({ en: t.value });
     else if (t.id === 'vZh') V.setPref({ zh: t.value });
+    else if (t.id === 'humanToggle') {
+      V.setPref({ human: t.checked });
+      toast(t.checked ? '英文單字會優先播放真人錄音' : '改為全部使用合成語音');
+    }
   });
 
   // 鍵盤（用電腦時方便）：空白鍵重聽、Enter 看答案／下一張、Y/N 判斷
