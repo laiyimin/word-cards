@@ -1,5 +1,69 @@
 {
  "decks": {
+  "dmxbbp1f0i96a1": {
+   "c": 1796530199148,
+   "cards": [
+    {
+     "en": "meat",
+     "ex": "",
+     "id": "cmxbbp1f0vbc8i",
+     "pos": "",
+     "zh": "肉"
+    },
+    {
+     "en": "pasta",
+     "ex": "",
+     "id": "cmxbbp1f0kw70d",
+     "pos": "",
+     "zh": "義大利麵"
+    },
+    {
+     "en": "fish",
+     "ex": "",
+     "id": "cmxbbp1f00wzyc",
+     "pos": "",
+     "zh": "魚"
+    },
+    {
+     "en": "shellfish",
+     "ex": "",
+     "id": "cmxbbp1f0zvfk8",
+     "pos": "",
+     "zh": "甲殼魚"
+    },
+    {
+     "en": "cereal",
+     "ex": "",
+     "id": "cmxbbp1f0czovv",
+     "pos": "",
+     "zh": "麥片"
+    },
+    {
+     "en": "soy sauce",
+     "ex": "",
+     "id": "cmxbbp1f0ww01o",
+     "pos": "",
+     "zh": "醬油"
+    },
+    {
+     "en": "egg",
+     "ex": "",
+     "id": "cmxbbp1f04qax2",
+     "pos": "",
+     "zh": "蛋"
+    },
+    {
+     "en": "vegetable",
+     "ex": "",
+     "id": "cmxbbp1f09euju",
+     "pos": "",
+     "zh": "蔬菜"
+    }
+   ],
+   "id": "dmxbbp1f0i96a1",
+   "name": "Unit 2 p.6",
+   "u": 1796536991808
+  },
   "dsample": {
    "c": 1796439600000,
    "cards": [
@@ -51,7 +115,179 @@
    "u": 1796439600000
   }
  },
- "history": {},
- "stats": {},
+ "history": {
+  "smxbbs4m2shogt": {
+   "at": 1796530343258,
+   "deckIds": [
+    "dmxbbp1f0i96a1"
+   ],
+   "done": true,
+   "first": 4,
+   "id": "smxbbs4m2shogt",
+   "label": "Unit 2 p.6",
+   "mode": "en",
+   "rounds": 4,
+   "secs": 1261,
+   "total": 8,
+   "u": 1796531604307
+  },
+  "smxbckh7ojoh7c": {
+   "at": 1796531665956,
+   "deckIds": [
+    "dmxbbp1f0i96a1"
+   ],
+   "done": true,
+   "first": 8,
+   "id": "smxbckh7ojoh7c",
+   "label": "Unit 2 p.6",
+   "mode": "en",
+   "rounds": 1,
+   "secs": 133,
+   "total": 8,
+   "u": 1796531798677
+  },
+  "smxbcovr6qdmcw": {
+   "at": 1796531871426,
+   "deckIds": [
+    "dmxbbp1f0i96a1"
+   ],
+   "done": false,
+   "first": 6,
+   "id": "smxbcovr6qdmcw",
+   "label": "Unit 2 p.6",
+   "mode": "en",
+   "rounds": 1,
+   "secs": 517,
+   "total": 8,
+   "u": 1796532388146
+  },
+  "smxbfrbyl74xw0": {
+   "at": 1796537024589,
+   "deckIds": [
+    "dmxbbp1f0i96a1"
+   ],
+   "done": true,
+   "first": 5,
+   "id": "smxbfrbyl74xw0",
+   "label": "Unit 2 p.6",
+   "mode": "en",
+   "rounds": 4,
+   "secs": 706,
+   "total": 8,
+   "u": 1796537730589
+  },
+  "smxbg6vsairldb": {
+   "at": 1796537750122,
+   "deckIds": [
+    "dmxbbp1f0i96a1"
+   ],
+   "done": true,
+   "first": 6,
+   "id": "smxbg6vsairldb",
+   "label": "Unit 2 p.6",
+   "mode": "en",
+   "rounds": 2,
+   "secs": 400,
+   "total": 8,
+   "u": 1796538150389
+  },
+  "smxbgg8jgg53fj": {
+   "at": 1796538186556,
+   "deckIds": [
+    "dmxbbp1f0i96a1"
+   ],
+   "done": true,
+   "first": 8,
+   "id": "smxbgg8jgg53fj",
+   "label": "Unit 2 p.6",
+   "mode": "en",
+   "rounds": 1,
+   "secs": 167,
+   "total": 8,
+   "u": 1796538353521
+  }
+ },
+ "stats": {
+  "cmxbbp1f00wzyc": {
+   "e2W": 0,
+   "enW": 0,
+   "last": 1796538353520,
+   "n": 6,
+   "streak": 6,
+   "u": 1796538353520,
+   "weak": 0,
+   "zhW": 0
+  },
+  "cmxbbp1f04qax2": {
+   "e2W": 0,
+   "enW": 0,
+   "last": 1796538353520,
+   "n": 6,
+   "streak": 6,
+   "u": 1796538353520,
+   "weak": 0,
+   "zhW": 0
+  },
+  "cmxbbp1f09euju": {
+   "e2W": 0,
+   "enW": 3,
+   "last": 1796538353520,
+   "n": 6,
+   "streak": 2,
+   "u": 1796538353520,
+   "weak": 0,
+   "zhW": 0
+  },
+  "cmxbbp1f0czovv": {
+   "e2W": 0,
+   "enW": 1,
+   "last": 1796538353520,
+   "n": 6,
+   "streak": 5,
+   "u": 1796538353520,
+   "weak": 0,
+   "zhW": 0
+  },
+  "cmxbbp1f0kw70d": {
+   "e2W": 0,
+   "enW": 1,
+   "last": 1796538353520,
+   "n": 6,
+   "streak": 2,
+   "u": 1796538353520,
+   "weak": 0,
+   "zhW": 0
+  },
+  "cmxbbp1f0vbc8i": {
+   "e2W": 0,
+   "enW": 0,
+   "last": 1796538353520,
+   "n": 6,
+   "streak": 6,
+   "u": 1796538353520,
+   "weak": 0,
+   "zhW": 0
+  },
+  "cmxbbp1f0ww01o": {
+   "e2W": 0,
+   "enW": 3,
+   "last": 1796538353520,
+   "n": 6,
+   "streak": 1,
+   "u": 1796538353520,
+   "weak": 1,
+   "zhW": 0
+  },
+  "cmxbbp1f0zvfk8": {
+   "e2W": 0,
+   "enW": 3,
+   "last": 1796538353520,
+   "n": 6,
+   "streak": 1,
+   "u": 1796538353520,
+   "weak": 1,
+   "zhW": 0
+  }
+ },
  "v": 1
 }
