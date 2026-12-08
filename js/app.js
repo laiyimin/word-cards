@@ -5,7 +5,7 @@
   var S = window.Store;
   var P = window.WordParser;
   var V = window.Speech;
-  var VERSION = '1.1.0';
+  var VERSION = '1.1.1';
   var main = document.getElementById('main');
 
   // ---------- 小工具 ----------
@@ -1010,6 +1010,7 @@
       '<div class="row-btns wrap"><button class="btn-primary" data-act="save-token">儲存並測試</button>' +
       '<button class="btn" data-act="sync-now">立即同步</button>' +
       (c.token ? '<button class="btn ghost" data-act="clear-token">移除 token</button>' : '') + '</div>' +
+      '<div id="tokResult" class="tok-result"></div>' +
       '<details class="help"><summary>怎麼取得 token？（第一次設定看這裡）</summary><ol>' +
       '<li>用電腦登入 GitHub，打開 <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">建立 Fine-grained token</a>。</li>' +
       '<li><b>Token name</b> 填 <code>word-cards</code>；<b>Expiration</b> 選一年（到期後再建一個新的）。</li>' +
@@ -1195,12 +1196,17 @@
       var t = $('#tok').value.trim();
       S.setCfg({ token: t });
       if (!t) { toast('已移除 token'); renderSettings(); return; }
-      toast('測試中…');
+      var out = $('#tokResult');
+      var show = function (cls, html) { if (out) { out.className = 'tok-result ' + cls; out.innerHTML = html; } };
+      show('', '測試中…（會試寫一次，但不會改到資料）');
       S.testConnection().then(function (name) {
-        toast('✅ 連線成功：' + name);
+        show('ok', '✅ 測試成功：這組 token 可以讀取和寫入 ' + esc(name));
+        toast('✅ 測試成功，可以寫入');
         return S.sync();
       }).catch(function (e) {
-        toast('❌ ' + e.message, 5000);
+        show('bad', '❌ ' + esc(e.message));
+        toast('❌ 測試失敗', 3000);
+        S.reportError(e instanceof TypeError ? '連不上 GitHub，請確認網路' : e.message);
       }).then(renderBadge);
     },
     'clear-token': function () {

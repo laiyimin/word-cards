@@ -126,13 +126,18 @@
   function httpError(res, writing) {
     var msg;
     if (res.status === 401) msg = 'Token 無效或已過期，請到設定重新貼上';
-    else if (res.status === 403) msg = 'GitHub 拒絕存取（權限不足或請求太頻繁，稍後再試）';
-    else if (res.status === 404) msg = writing ? '寫入失敗：找不到 repo，或 token 沒有這個 repo 的寫入權限' : '找不到資料檔';
+    else if (res.status === 403 && writing) msg = NO_WRITE_MSG;
+    else if (res.status === 403) msg = 'GitHub 拒絕存取（可能是請求太頻繁，稍後再試）';
+    else if (res.status === 404 && writing) msg = NO_REPO_MSG;
+    else if (res.status === 404) msg = '找不到資料檔';
     else msg = 'GitHub 回應錯誤 (' + res.status + ')';
     var e = new Error(msg);
     e.status = res.status;
     return e;
   }
+
+  var NO_WRITE_MSG = 'Token 沒有寫入權限。請重新建立 token：Permissions → Contents 要選「Read and write」';
+  var NO_REPO_MSG = 'Token 沒有 word-cards 的權限。請重新建立 token：Repository access 選「Only select repositories」→ word-cards';
 
   function getRemote() {
     return ghFetch('GET', null, true).then(function (res) {
@@ -279,21 +284,28 @@
     },
 
     sync: sync,
+    reportError: function (msg) { setStatus('error', msg); },
 
-    // 測試連線：讀一次、確認 token 有寫入權限（不改任何資料）
+    // 測試連線：真的試寫一次，但故意給錯的版本號（sha），讓 GitHub 一定拒絕、不會改到任何資料。
+    // 有寫入權限 → 409（版本不符）；沒有寫入權限 → 403；token 看不到 repo → 404；token 無效 → 401。
+    // （不能只看 repo 的 permissions 欄位：那是帳號本身的權限，不是這組 token 的。）
     testConnection: function () {
       if (!cfg.token) return Promise.reject(new Error('還沒有貼上 token'));
-      var headers = { Accept: 'application/vnd.github+json', Authorization: 'Bearer ' + cfg.token };
-      var url = cfg.api.replace(/\/+$/, '') + '/repos/' + encodeURIComponent(cfg.owner) + '/' + encodeURIComponent(cfg.repo);
-      return fetch(url, { headers: headers, cache: 'no-store' }).then(function (res) {
-        if (!res.ok) throw httpError(res);
-        return res.json();
-      }).then(function (repo) {
-        var p = repo.permissions || {};
-        if (!p.push && !p.admin && !p.maintain) {
-          throw new Error('Token 可以讀取，但沒有寫入權限（Contents 要選 Read and write）');
-        }
-        return repo.full_name;
+      var repoName = cfg.owner + '/' + cfg.repo;
+      return getRemote().then(function (remote) {
+        if (remote.badToken) throw httpError({ status: 401 });
+        var d = remote.data || emptyData();
+        var body = {
+          message: '寫入權限測試（版本號是假的，GitHub 會拒絕，不會改到資料）',
+          // 內容就是目前的資料：萬一真的被接受，資料也完全不變
+          content: b64encode(JSON.stringify(sortKeys(d), null, 1) + '\n'),
+          sha: '0000000000000000000000000000000000000000',
+          branch: cfg.branch
+        };
+        return ghFetch('PUT', body, true);
+      }).then(function (res) {
+        if (res.status === 409 || res.ok) return repoName;
+        throw httpError(res, true);
       });
     },
 
