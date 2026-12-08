@@ -5,7 +5,7 @@
   var S = window.Store;
   var P = window.WordParser;
   var V = window.Speech;
-  var VERSION = '1.1.1';
+  var VERSION = '1.1.2';
   var main = document.getElementById('main');
 
   // ---------- 小工具 ----------
@@ -966,6 +966,10 @@
   // ======================================================================
   // 設定
   // ======================================================================
+  // GitHub 支援用網址參數預先填好 token 的名稱、期限與權限（Contents 讀寫）
+  var TOKEN_URL = 'https://github.com/settings/personal-access-tokens/new' +
+    '?name=word-cards&description=word-cards+app+sync&expires_in=366&contents=write';
+
   var QUALITY_LABEL = ['精簡版', '', '加強版', '★高品質'];
   function voiceLabel(v) {
     var q = QUALITY_LABEL[V.quality(v)];
@@ -1012,11 +1016,11 @@
       (c.token ? '<button class="btn ghost" data-act="clear-token">移除 token</button>' : '') + '</div>' +
       '<div id="tokResult" class="tok-result"></div>' +
       '<details class="help"><summary>怎麼取得 token？（第一次設定看這裡）</summary><ol>' +
-      '<li>用電腦登入 GitHub，打開 <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">建立 Fine-grained token</a>。</li>' +
-      '<li><b>Token name</b> 填 <code>word-cards</code>；<b>Expiration</b> 選一年（到期後再建一個新的）。</li>' +
-      '<li><b>Repository access</b> 選 <b>Only select repositories</b> → 選 <code>' + esc(c.repo) + '</code>。</li>' +
-      '<li><b>Permissions</b> → <b>Repository permissions</b> → <b>Contents</b> 改成 <b>Read and write</b>。</li>' +
-      '<li>按 <b>Generate token</b>，複製 <code>github_pat_</code> 開頭的那串，貼到上面再按「儲存並測試」。</li>' +
+      '<li>登入 GitHub 後，打開這個 <a href="' + TOKEN_URL + '" target="_blank" rel="noopener">已經幫你填好的建立頁面</a>' +
+      '（名稱、一年期限、<b>Contents: Read and write</b> 權限都已設定好）。</li>' +
+      '<li>只剩一個要自己選：<b>Repository access</b> 選 <b>Only select repositories</b>，再從下拉選單選 <code>' + esc(c.repo) + '</code>。</li>' +
+      '<li>拉到最下面，確認 <b>Permissions</b> 裡有 <b>Contents</b>（Read and write）和 <b>Metadata</b>（Read-only），按 <b>Generate token</b>。</li>' +
+      '<li>複製 <code>github_pat_</code> 開頭的那串（只會顯示這一次），貼到上面再按「儲存並測試」。</li>' +
       '</ol><p class="muted small">Token 只存在這台裝置的瀏覽器裡，不會上傳到 GitHub。它只能改這一個 repo 的檔案。</p></details>' +
       '<details class="help"><summary>把設定傳到 iPad（不用在 iPad 上打 token）</summary>' +
       '<p>在已經設定好的電腦上按下面的按鈕，把連結用 LINE 或 Email 傳給自己，再用 iPad 的 Safari 打開，就會自動完成設定。</p>' +
