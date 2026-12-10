@@ -325,15 +325,15 @@
    "deckIds": [
     "dmxhhpc6hmidr5"
    ],
-   "done": false,
+   "done": true,
    "first": 11,
    "id": "smxhi3i01awm4o",
    "label": "3-2",
    "mode": "en",
-   "rounds": 1,
-   "secs": 241,
+   "rounds": 2,
+   "secs": 270,
    "total": 13,
-   "u": 1796903989541
+   "u": 1796904018469
   }
  },
  "stats": {
