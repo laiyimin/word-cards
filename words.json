@@ -304,6 +304,21 @@
    "secs": 167,
    "total": 8,
    "u": 1796538353521
+  },
+  "smxhhpskahsio1": {
+   "at": 1796903109082,
+   "deckIds": [
+    "dmxhhpc6hmidr5"
+   ],
+   "done": false,
+   "first": 8,
+   "id": "smxhhpskahsio1",
+   "label": "3-2",
+   "mode": "en",
+   "rounds": 1,
+   "secs": 335,
+   "total": 13,
+   "u": 1796903443971
   }
  },
  "stats": {
@@ -385,6 +400,136 @@
    "streak": 1,
    "u": 1796538353520,
    "weak": 1,
+   "zhW": 0
+  },
+  "cmxhhpc6h0oke8": {
+   "e2W": 0,
+   "enW": 1,
+   "last": 1796903443970,
+   "n": 1,
+   "streak": 0,
+   "u": 1796903443970,
+   "weak": 2,
+   "zhW": 0
+  },
+  "cmxhhpc6h3ytn9": {
+   "e2W": 0,
+   "enW": 0,
+   "last": 1796903443970,
+   "n": 1,
+   "streak": 1,
+   "u": 1796903443970,
+   "weak": 0,
+   "zhW": 0
+  },
+  "cmxhhpc6h46itw": {
+   "e2W": 0,
+   "enW": 1,
+   "last": 1796903443970,
+   "n": 1,
+   "streak": 0,
+   "u": 1796903443970,
+   "weak": 2,
+   "zhW": 1
+  },
+  "cmxhhpc6hahori": {
+   "e2W": 0,
+   "enW": 1,
+   "last": 1796903443970,
+   "n": 1,
+   "streak": 0,
+   "u": 1796903443970,
+   "weak": 2,
+   "zhW": 0
+  },
+  "cmxhhpc6hb8dkm": {
+   "e2W": 0,
+   "enW": 0,
+   "last": 1796903443970,
+   "n": 1,
+   "streak": 1,
+   "u": 1796903443970,
+   "weak": 0,
+   "zhW": 0
+  },
+  "cmxhhpc6hcic28": {
+   "e2W": 0,
+   "enW": 0,
+   "last": 1796903443970,
+   "n": 1,
+   "streak": 1,
+   "u": 1796903443970,
+   "weak": 0,
+   "zhW": 0
+  },
+  "cmxhhpc6hckvyy": {
+   "e2W": 0,
+   "enW": 1,
+   "last": 1796903443970,
+   "n": 1,
+   "streak": 0,
+   "u": 1796903443970,
+   "weak": 2,
+   "zhW": 1
+  },
+  "cmxhhpc6hcnxe1": {
+   "e2W": 0,
+   "enW": 0,
+   "last": 1796903443970,
+   "n": 1,
+   "streak": 1,
+   "u": 1796903443970,
+   "weak": 0,
+   "zhW": 0
+  },
+  "cmxhhpc6hnuujq": {
+   "e2W": 0,
+   "enW": 0,
+   "last": 1796903443970,
+   "n": 1,
+   "streak": 1,
+   "u": 1796903443970,
+   "weak": 0,
+   "zhW": 0
+  },
+  "cmxhhpc6hrzium": {
+   "e2W": 0,
+   "enW": 1,
+   "last": 1796903443970,
+   "n": 1,
+   "streak": 0,
+   "u": 1796903443970,
+   "weak": 2,
+   "zhW": 0
+  },
+  "cmxhhpc6hw2vgj": {
+   "e2W": 0,
+   "enW": 0,
+   "last": 1796903443970,
+   "n": 1,
+   "streak": 1,
+   "u": 1796903443970,
+   "weak": 0,
+   "zhW": 0
+  },
+  "cmxhhpc6hxbg1t": {
+   "e2W": 0,
+   "enW": 0,
+   "last": 1796903443970,
+   "n": 1,
+   "streak": 1,
+   "u": 1796903443970,
+   "weak": 0,
+   "zhW": 0
+  },
+  "cmxhhpc6hzuljr": {
+   "e2W": 0,
+   "enW": 0,
+   "last": 1796903443970,
+   "n": 1,
+   "streak": 1,
+   "u": 1796903443970,
+   "weak": 0,
    "zhW": 0
   }
  },
