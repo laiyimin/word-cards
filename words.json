@@ -64,6 +64,105 @@
    "name": "Unit 2 p.6",
    "u": 1796536991808
   },
+  "dmxhhpc6hmidr5": {
+   "c": 1796903087849,
+   "cards": [
+    {
+     "en": "gum",
+     "ex": "",
+     "id": "cmxhhpc6h0oke8",
+     "pos": "",
+     "zh": "口香糖"
+    },
+    {
+     "en": "gun",
+     "ex": "",
+     "id": "cmxhhpc6hahori",
+     "pos": "",
+     "zh": "槍"
+    },
+    {
+     "en": "nut",
+     "ex": "",
+     "id": "cmxhhpc6hckvyy",
+     "pos": "",
+     "zh": "堅果"
+    },
+    {
+     "en": "peanut",
+     "ex": "",
+     "id": "cmxhhpc6hrzium",
+     "pos": "",
+     "zh": "花生"
+    },
+    {
+     "en": "pea",
+     "ex": "",
+     "id": "cmxhhpc6h46itw",
+     "pos": "",
+     "zh": "豆子"
+    },
+    {
+     "en": "cat",
+     "ex": "",
+     "id": "cmxhhpc6hw2vgj",
+     "pos": "",
+     "zh": "貓"
+    },
+    {
+     "en": "bed",
+     "ex": "",
+     "id": "cmxhhpc6hcnxe1",
+     "pos": "",
+     "zh": "床"
+    },
+    {
+     "en": "fish",
+     "ex": "",
+     "id": "cmxhhpc6hnuujq",
+     "pos": "",
+     "zh": "魚"
+    },
+    {
+     "en": "box",
+     "ex": "",
+     "id": "cmxhhpc6hb8dkm",
+     "pos": "",
+     "zh": "箱子"
+    },
+    {
+     "en": "cake",
+     "ex": "",
+     "id": "cmxhhpc6hxbg1t",
+     "pos": "",
+     "zh": "蛋糕"
+    },
+    {
+     "en": "bee",
+     "ex": "",
+     "id": "cmxhhpc6hzuljr",
+     "pos": "",
+     "zh": "蜜蜂"
+    },
+    {
+     "en": "bike",
+     "ex": "",
+     "id": "cmxhhpc6hcic28",
+     "pos": "",
+     "zh": "腳踏車"
+    },
+    {
+     "en": "home",
+     "ex": "",
+     "id": "cmxhhpc6h3ytn9",
+     "pos": "",
+     "zh": "家"
+    }
+   ],
+   "id": "dmxhhpc6hmidr5",
+   "name": "3-2",
+   "u": 1796903087849
+  },
   "dsample": {
    "c": 1796439600000,
    "cards": [
