@@ -163,6 +163,84 @@
    "name": "3-2",
    "u": 1796903087849
   },
+  "dmxl6fftmmjx5s": {
+   "c": 1797126014938,
+   "cards": [
+    {
+     "en": "smart",
+     "ex": "",
+     "id": "cmxl6fftm4nrts",
+     "pos": "",
+     "zh": "聰明的"
+    },
+    {
+     "en": "warm",
+     "ex": "",
+     "id": "cmxl6fftmkocb5",
+     "pos": "",
+     "zh": "溫暖的"
+    },
+    {
+     "en": "dodgeball",
+     "ex": "",
+     "id": "cmxl6fftm5rpyd",
+     "pos": "",
+     "zh": "躲避球"
+    },
+    {
+     "en": "fall",
+     "ex": "",
+     "id": "cmxl6fftm7ozgv",
+     "pos": "",
+     "zh": "秋天"
+    },
+    {
+     "en": "spring",
+     "ex": "",
+     "id": "cmxl6fftmsu92f",
+     "pos": "",
+     "zh": "春天"
+    },
+    {
+     "en": "January",
+     "ex": "",
+     "id": "cmxl6fftmnu94z",
+     "pos": "",
+     "zh": "一月"
+    },
+    {
+     "en": "February",
+     "ex": "",
+     "id": "cmxl6fftm4w7d9",
+     "pos": "",
+     "zh": "二月"
+    },
+    {
+     "en": "March",
+     "ex": "",
+     "id": "cmxl6fftm76a8k",
+     "pos": "",
+     "zh": "三月"
+    },
+    {
+     "en": "Septenber",
+     "ex": "",
+     "id": "cmxl6fftmnw6gs",
+     "pos": "",
+     "zh": "九月"
+    },
+    {
+     "en": "November",
+     "ex": "",
+     "id": "cmxl6fftmhzdi6",
+     "pos": "",
+     "zh": "十一月"
+    }
+   ],
+   "id": "dmxl6fftmmjx5s",
+   "name": "澤考試",
+   "u": 1797126014938
+  },
   "dsample": {
    "c": 1796439600000,
    "cards": [
