@@ -577,6 +577,21 @@
    "secs": 56,
    "total": 6,
    "u": 1797126786820
+  },
+  "smxl6xucrwvclg": {
+   "at": 1797126873579,
+   "deckIds": [
+    "dmxl6xpy14qhti"
+   ],
+   "done": true,
+   "first": 1,
+   "id": "smxl6xucrwvclg",
+   "label": "12/13 單字",
+   "mode": "en",
+   "rounds": 1,
+   "secs": 28,
+   "total": 1,
+   "u": 1797126901294
   }
  },
  "stats": {
@@ -887,6 +902,16 @@
    "n": 3,
    "streak": 3,
    "u": 1797126710443,
+   "weak": 0,
+   "zhW": 0
+  },
+  "cmxl6xpy13na0y": {
+   "e2W": 0,
+   "enW": 0,
+   "last": 1797126901293,
+   "n": 1,
+   "streak": 1,
+   "u": 1797126901293,
    "weak": 0,
    "zhW": 0
   },
