@@ -502,6 +502,21 @@
    "secs": 124,
    "total": 13,
    "u": 1797032141829
+  },
+  "smxl6jne515s7h": {
+   "at": 1797126211373,
+   "deckIds": [
+    "dmxl6fftmmjx5s"
+   ],
+   "done": false,
+   "first": 7,
+   "id": "smxl6jne515s7h",
+   "label": "澤考試",
+   "mode": "en",
+   "rounds": 1,
+   "secs": 176,
+   "total": 10,
+   "u": 1797126387873
   }
  },
  "stats": {
@@ -712,6 +727,106 @@
    "n": 8,
    "streak": 8,
    "u": 1797032141828,
+   "weak": 0,
+   "zhW": 0
+  },
+  "cmxl6fftm4nrts": {
+   "e2W": 0,
+   "enW": 0,
+   "last": 1797126387872,
+   "n": 1,
+   "streak": 1,
+   "u": 1797126387872,
+   "weak": 0,
+   "zhW": 0
+  },
+  "cmxl6fftm4w7d9": {
+   "e2W": 0,
+   "enW": 1,
+   "last": 1797126387872,
+   "n": 1,
+   "streak": 0,
+   "u": 1797126387872,
+   "weak": 2,
+   "zhW": 1
+  },
+  "cmxl6fftm5rpyd": {
+   "e2W": 0,
+   "enW": 0,
+   "last": 1797126387872,
+   "n": 1,
+   "streak": 1,
+   "u": 1797126387872,
+   "weak": 0,
+   "zhW": 0
+  },
+  "cmxl6fftm76a8k": {
+   "e2W": 0,
+   "enW": 0,
+   "last": 1797126387872,
+   "n": 1,
+   "streak": 1,
+   "u": 1797126387872,
+   "weak": 0,
+   "zhW": 0
+  },
+  "cmxl6fftm7ozgv": {
+   "e2W": 0,
+   "enW": 0,
+   "last": 1797126387872,
+   "n": 1,
+   "streak": 1,
+   "u": 1797126387872,
+   "weak": 0,
+   "zhW": 0
+  },
+  "cmxl6fftmhzdi6": {
+   "e2W": 0,
+   "enW": 1,
+   "last": 1797126387872,
+   "n": 1,
+   "streak": 0,
+   "u": 1797126387872,
+   "weak": 2,
+   "zhW": 1
+  },
+  "cmxl6fftmkocb5": {
+   "e2W": 0,
+   "enW": 1,
+   "last": 1797126387872,
+   "n": 1,
+   "streak": 0,
+   "u": 1797126387872,
+   "weak": 2,
+   "zhW": 0
+  },
+  "cmxl6fftmnu94z": {
+   "e2W": 0,
+   "enW": 0,
+   "last": 1797126387872,
+   "n": 1,
+   "streak": 1,
+   "u": 1797126387872,
+   "weak": 0,
+   "zhW": 0
+  },
+  "cmxl6fftmnw6gs": {
+   "e2W": 0,
+   "enW": 0,
+   "last": 1797126387872,
+   "n": 1,
+   "streak": 1,
+   "u": 1797126387872,
+   "weak": 0,
+   "zhW": 0
+  },
+  "cmxl6fftmsu92f": {
+   "e2W": 0,
+   "enW": 0,
+   "last": 1797126387872,
+   "n": 1,
+   "streak": 1,
+   "u": 1797126387872,
    "weak": 0,
    "zhW": 0
   }
