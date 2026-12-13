@@ -523,15 +523,15 @@
    "deckIds": [
     "dmxl6fftmmjx5s"
    ],
-   "done": false,
+   "done": true,
    "first": 8,
    "id": "smxl6otohw1k9y",
    "label": "澤考試",
    "mode": "zh",
-   "rounds": 1,
-   "secs": 76,
+   "rounds": 3,
+   "secs": 126,
    "total": 10,
-   "u": 1797126528610
+   "u": 1797126578436
   }
  },
  "stats": {
