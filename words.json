@@ -251,6 +251,70 @@
    "id": "dmxl6zja3c4arb",
    "u": 1797127022403
   },
+  "dmxn7ddnougmgh": {
+   "c": 1797248530788,
+   "cards": [
+    {
+     "en": "have a snack",
+     "ex": "",
+     "id": "cmxn7ddno3afd8",
+     "pos": "",
+     "zh": "吃點心"
+    },
+    {
+     "en": "exercise",
+     "ex": "",
+     "id": "cmxn7ddnohc2xb",
+     "pos": "",
+     "zh": "運動"
+    },
+    {
+     "en": "use a computer",
+     "ex": "",
+     "id": "cmxn7ddnosf1s1",
+     "pos": "",
+     "zh": "用電腦"
+    },
+    {
+     "en": "watch movies",
+     "ex": "",
+     "id": "cmxn7ddnod92nr",
+     "pos": "",
+     "zh": "看電影"
+    },
+    {
+     "en": "do homework",
+     "ex": "",
+     "id": "cmxn7ddnoo21yb",
+     "pos": "",
+     "zh": "做作業"
+    },
+    {
+     "en": "listen to music",
+     "ex": "",
+     "id": "cmxn7ddnochdor",
+     "pos": "",
+     "zh": "聽音樂"
+    },
+    {
+     "en": "clean up",
+     "ex": "",
+     "id": "cmxn7ddnoc9726",
+     "pos": "",
+     "zh": "打掃"
+    },
+    {
+     "en": "wash the car",
+     "ex": "",
+     "id": "cmxn7ddnohkdkx",
+     "pos": "",
+     "zh": "洗車"
+    }
+   ],
+   "id": "dmxn7ddnougmgh",
+   "name": "Unit 3 p.10",
+   "u": 1797248530788
+  },
   "dsample": {
    "c": 1796439600000,
    "cards": [
