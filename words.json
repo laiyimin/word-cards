@@ -651,6 +651,21 @@
    "secs": 28,
    "total": 1,
    "u": 1797126901294
+  },
+  "smxoq1brcb7zcu": {
+   "at": 1797340347336,
+   "deckIds": [
+    "dmxn7ddnougmgh"
+   ],
+   "done": false,
+   "first": 5,
+   "id": "smxoq1brcb7zcu",
+   "label": "Unit 3 p.10",
+   "mode": "zh",
+   "rounds": 1,
+   "secs": 1126,
+   "total": 8,
+   "u": 1797341473788
   }
  },
  "stats": {
@@ -971,6 +986,86 @@
    "n": 1,
    "streak": 1,
    "u": 1797126901293,
+   "weak": 0,
+   "zhW": 0
+  },
+  "cmxn7ddno3afd8": {
+   "e2W": 1,
+   "enW": 0,
+   "last": 1797341473787,
+   "n": 1,
+   "streak": 0,
+   "u": 1797341473787,
+   "weak": 2,
+   "zhW": 0
+  },
+  "cmxn7ddnoc9726": {
+   "e2W": 0,
+   "enW": 0,
+   "last": 1797341473787,
+   "n": 1,
+   "streak": 1,
+   "u": 1797341473787,
+   "weak": 0,
+   "zhW": 0
+  },
+  "cmxn7ddnochdor": {
+   "e2W": 1,
+   "enW": 0,
+   "last": 1797341473787,
+   "n": 1,
+   "streak": 0,
+   "u": 1797341473787,
+   "weak": 2,
+   "zhW": 0
+  },
+  "cmxn7ddnod92nr": {
+   "e2W": 1,
+   "enW": 0,
+   "last": 1797341473787,
+   "n": 1,
+   "streak": 0,
+   "u": 1797341473787,
+   "weak": 2,
+   "zhW": 0
+  },
+  "cmxn7ddnohc2xb": {
+   "e2W": 0,
+   "enW": 0,
+   "last": 1797341473787,
+   "n": 1,
+   "streak": 1,
+   "u": 1797341473787,
+   "weak": 0,
+   "zhW": 0
+  },
+  "cmxn7ddnohkdkx": {
+   "e2W": 0,
+   "enW": 0,
+   "last": 1797341473787,
+   "n": 1,
+   "streak": 1,
+   "u": 1797341473787,
+   "weak": 0,
+   "zhW": 0
+  },
+  "cmxn7ddnoo21yb": {
+   "e2W": 0,
+   "enW": 0,
+   "last": 1797341473787,
+   "n": 1,
+   "streak": 1,
+   "u": 1797341473787,
+   "weak": 0,
+   "zhW": 0
+  },
+  "cmxn7ddnosf1s1": {
+   "e2W": 0,
+   "enW": 0,
+   "last": 1797341473787,
+   "n": 1,
+   "streak": 1,
+   "u": 1797341473787,
    "weak": 0,
    "zhW": 0
   },
