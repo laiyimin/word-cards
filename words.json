@@ -315,6 +315,70 @@
    "name": "Unit 3 p.10",
    "u": 1797248530788
   },
+  "dmxrin4anfuws9": {
+   "c": 1797509325695,
+   "cards": [
+    {
+     "en": "supermarket",
+     "ex": "",
+     "id": "cmxrin4anw0eei",
+     "pos": "",
+     "zh": "超市"
+    },
+    {
+     "en": "Excuse me",
+     "ex": "",
+     "id": "cmxrin4anre3hy",
+     "pos": "",
+     "zh": "不好意思"
+    },
+    {
+     "en": "Sure",
+     "ex": "",
+     "id": "cmxrin4antbqnm",
+     "pos": "",
+     "zh": "當然"
+    },
+    {
+     "en": "Where's",
+     "ex": "",
+     "id": "cmxrin4anmxiqh",
+     "pos": "",
+     "zh": "哪裡"
+    },
+    {
+     "en": "Aisle",
+     "ex": "",
+     "id": "cmxrin4an0y6qr",
+     "pos": "",
+     "zh": "走道"
+    },
+    {
+     "en": "How about",
+     "ex": "",
+     "id": "cmxrin4aneclo4",
+     "pos": "",
+     "zh": "如何"
+    },
+    {
+     "en": "Great",
+     "ex": "",
+     "id": "cmxrin4an6k8kz",
+     "pos": "",
+     "zh": "太棒了"
+    },
+    {
+     "en": "Let's look",
+     "ex": "",
+     "id": "cmxrin4ans1le0",
+     "pos": "",
+     "zh": "我們去看看吧"
+    }
+   ],
+   "id": "dmxrin4anfuws9",
+   "name": "12/17 單字",
+   "u": 1797509325695
+  },
   "dsample": {
    "c": 1796439600000,
    "cards": [
