@@ -730,6 +730,21 @@
    "secs": 1126,
    "total": 8,
    "u": 1797341473788
+  },
+  "smxrk324bxxtr9": {
+   "at": 1797511748987,
+   "deckIds": [
+    "dmxrin4anfuws9"
+   ],
+   "done": true,
+   "first": 8,
+   "id": "smxrk324bxxtr9",
+   "label": "12/17 單字",
+   "mode": "en",
+   "rounds": 1,
+   "secs": 49,
+   "total": 8,
+   "u": 1797511798151
   }
  },
  "stats": {
@@ -1130,6 +1145,86 @@
    "n": 1,
    "streak": 1,
    "u": 1797341473787,
+   "weak": 0,
+   "zhW": 0
+  },
+  "cmxrin4an0y6qr": {
+   "e2W": 0,
+   "enW": 0,
+   "last": 1797511798150,
+   "n": 1,
+   "streak": 1,
+   "u": 1797511798150,
+   "weak": 0,
+   "zhW": 0
+  },
+  "cmxrin4an6k8kz": {
+   "e2W": 0,
+   "enW": 0,
+   "last": 1797511798150,
+   "n": 1,
+   "streak": 1,
+   "u": 1797511798150,
+   "weak": 0,
+   "zhW": 0
+  },
+  "cmxrin4aneclo4": {
+   "e2W": 0,
+   "enW": 0,
+   "last": 1797511798150,
+   "n": 1,
+   "streak": 1,
+   "u": 1797511798150,
+   "weak": 0,
+   "zhW": 0
+  },
+  "cmxrin4anmxiqh": {
+   "e2W": 0,
+   "enW": 0,
+   "last": 1797511798150,
+   "n": 1,
+   "streak": 1,
+   "u": 1797511798150,
+   "weak": 0,
+   "zhW": 0
+  },
+  "cmxrin4anre3hy": {
+   "e2W": 0,
+   "enW": 0,
+   "last": 1797511798150,
+   "n": 1,
+   "streak": 1,
+   "u": 1797511798150,
+   "weak": 0,
+   "zhW": 0
+  },
+  "cmxrin4ans1le0": {
+   "e2W": 0,
+   "enW": 0,
+   "last": 1797511798150,
+   "n": 1,
+   "streak": 1,
+   "u": 1797511798150,
+   "weak": 0,
+   "zhW": 0
+  },
+  "cmxrin4antbqnm": {
+   "e2W": 0,
+   "enW": 0,
+   "last": 1797511798150,
+   "n": 1,
+   "streak": 1,
+   "u": 1797511798150,
+   "weak": 0,
+   "zhW": 0
+  },
+  "cmxrin4anw0eei": {
+   "e2W": 0,
+   "enW": 0,
+   "last": 1797511798150,
+   "n": 1,
+   "streak": 1,
+   "u": 1797511798150,
    "weak": 0,
    "zhW": 0
   },
