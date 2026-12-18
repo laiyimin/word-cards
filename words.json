@@ -856,15 +856,15 @@
    "deckIds": [
     "dmxrin4anfuws9"
    ],
-   "done": false,
+   "done": true,
    "first": 6,
    "id": "smxtmaocpp738i",
    "label": "12/17 單字",
    "mode": "en",
-   "rounds": 1,
-   "secs": 527,
+   "rounds": 2,
+   "secs": 581,
    "total": 8,
-   "u": 1797636923334
+   "u": 1797636977262
   }
  },
  "stats": {
