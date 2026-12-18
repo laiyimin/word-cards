@@ -841,15 +841,15 @@
    "deckIds": [
     "dmxrin4anfuws9"
    ],
-   "done": false,
+   "done": true,
    "first": 3,
    "id": "smxsy8r2wwpgk0",
    "label": "12/17 單字",
    "mode": "en",
-   "rounds": 1,
-   "secs": 499,
+   "rounds": 3,
+   "secs": 705,
    "total": 8,
-   "u": 1797596494022
+   "u": 1797596700569
   }
  },
  "stats": {
